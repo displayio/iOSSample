@@ -19,8 +19,7 @@ typedef NS_ENUM(NSInteger, PlacementType) {
     PlacementTypeInterscrollerVideo,
     PlacementTypeInterscrollerVideoORTB,
     PlacementTypeInterscrollerHtml,
-    PlacementTypeBanner,
-    PlacementTypeMediumRectangle
+    PlacementTypeBanner
 };
 
 #endif /* PlacementType_h */

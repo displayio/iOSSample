@@ -99,9 +99,6 @@ BOOL didLayoutSubviews;
         case PlacementTypeBanner:
             typeString = @"Banner";
             break;
-        case PlacementTypeMediumRectangle:
-            typeString = @"Medium Rectangle";
-            break;
         case PlacementTypeInFeedSwiftUI:
             typeString = @"Infeed (SwiftUI)";
             break;

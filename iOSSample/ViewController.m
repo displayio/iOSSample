@@ -38,7 +38,6 @@
         @{@"id": @"6340", @"type": @(PlacementTypeInterscrollerVideo)},
         @{@"id": @"6340", @"type": @(PlacementTypeInterscrollerVideoORTB)},   // Video oRTB in CollectionView
         @{@"id": @"6299", @"type": @(PlacementTypeBanner)},
-        @{@"id": @"6372", @"type": @(PlacementTypeMediumRectangle)},
         @{@"id": @"5427", @"type": @(PlacementTypeInterstitialHtml)},
         @{@"id": @"5362", @"type": @(PlacementTypeInFeedHtml)},
         @{@"id": @"6339", @"type": @(PlacementTypeInterscrollerHtml)},

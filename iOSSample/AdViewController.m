@@ -58,7 +58,7 @@
 - (IBAction)showPressed:(id)sender {
     self.showButton.enabled = NO;
     self.loadButton.enabled = YES;
-    if (self.placementType == PlacementTypeBanner || self.placementType == PlacementTypeMediumRectangle) {
+    if (self.placementType == PlacementTypeBanner) {
         BannerViewController *viewController = [BannerViewController new];
         viewController.ad = self.ad;
         
